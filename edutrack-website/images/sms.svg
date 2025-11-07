@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="20" fill="#FFF9F6"/>
+  <g transform="translate(120,80)" fill="#FF8A65">
+    <rect x="0" y="0" width="520" height="300" rx="18" fill="#fff" stroke="#FFEFE8"/>
+    <path d="M40 60h440v12H40z" fill="#FFEFE8"/>
+    <rect x="40" y="120" width="360" height="16" rx="6" fill="#FFF2EE"/>
+    <rect x="40" y="160" width="420" height="16" rx="6" fill="#FFF2EE"/>
+  </g>
+  <text x="120" y="420" fill="#BF360C" font-family="Poppins, Arial" font-size="28">Automatic SMS Alerts</text>
+</svg>

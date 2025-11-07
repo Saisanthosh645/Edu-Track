@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Preview - EduTrack Rural</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>EduTrack Rural</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="demo.html">Live Demo</a></li>
+                <li><a href="dashboard.html">Dashboard Preview</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="dashboard-preview" data-aos="fade-up">
+        <h2>Teacher Dashboard Preview</h2>
+        <div class="chart-container">
+            <div class="summary-cards">
+                <div class="summary-card">
+                    <h4>Total Students</h4>
+                    <p id="totalStudents">—</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Good (≥85%)</h4>
+                    <p id="countGood">—</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Moderate (70–84%)</h4>
+                    <p id="countModerate">—</p>
+                </div>
+                <div class="summary-card">
+                    <h4>At Risk (&lt;70%)</h4>
+                    <p id="countAtRisk">—</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Marked Today</h4>
+                    <p id="markedToday">0</p>
+                </div>
+            </div>
+
+            <div class="chart-grid">
+                <div>
+                    <canvas id="attendanceBar"></canvas>
+                    <div style="height:12px"></div>
+                    <canvas id="attendanceTrend" style="height:160px"></canvas>
+                </div>
+                <aside class="risk-list">
+                    <h3>Students & Status</h3>
+                    <table id="studentsTable">
+                        <thead>
+                            <tr><th>Name</th><th>Attendance</th><th>Status</th><th>Present</th></tr>
+                        </thead>
+                        <tbody>
+                            <!-- populated by JS -->
+                        </tbody>
+                    </table>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 EduTrack Rural. <a href="contact.html">Contact Us</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/chart.js"></script>
+</body>
+</html>

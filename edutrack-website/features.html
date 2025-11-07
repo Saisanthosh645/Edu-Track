@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - EduTrack Rural</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>EduTrack Rural</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="demo.html">Live Demo</a></li>
+                <li><a href="dashboard.html">Dashboard Preview</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="features-list" class="features-tabs" data-aos="fade-up">
+        <h2>Key Features</h2>
+        <div class="tabs-container">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="offline">Offline Attendance</button>
+                <button class="tab-btn" data-tab="qr">QR Student IDs</button>
+                <button class="tab-btn" data-tab="sms">Automatic SMS</button>
+                <button class="tab-btn" data-tab="progress">Progress Tracker</button>
+                <button class="tab-btn" data-tab="dashboard">Teacher Dashboard</button>
+            </div>
+
+            <div class="tab-panels">
+                <div class="tab-panel" id="offline">
+                    <div class="panel-content">
+                        <img src="images/offline.svg" alt="Offline attendance" loading="lazy">
+                        <div class="panel-text">
+                            <h3>Offline Attendance App</h3>
+                            <p>Works without internet, storing data locally until sync.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="qr" style="display:none;">
+                    <div class="panel-content">
+                        <img src="images/qr.svg" alt="QR student IDs" loading="lazy">
+                        <div class="panel-text">
+                            <h3>QR Student IDs</h3>
+                            <p>Low-cost cards for easy scanning.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="sms" style="display:none;">
+                    <div class="panel-content">
+                        <img src="images/sms.svg" alt="SMS alerts" loading="lazy">
+                        <div class="panel-text">
+                            <h3>Automatic SMS Alerts</h3>
+                            <p>Parents notified daily about attendance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="progress" style="display:none;">
+                    <div class="panel-content">
+                        <img src="images/progress.svg" alt="Progress tracker" loading="lazy">
+                        <div class="panel-text">
+                            <h3>Learning Progress Tracker</h3>
+                            <p>Monitor milestones and performance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-panel" id="dashboard" style="display:none;">
+                    <div class="panel-content">
+                        <img src="images/dashboard.svg" alt="Teacher dashboard" loading="lazy">
+                        <div class="panel-text">
+                            <h3>Dashboard for Teachers</h3>
+                            <p>Charts for attendance trends and risk alerts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 EduTrack Rural. <a href="contact.html">Contact Us</a></p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

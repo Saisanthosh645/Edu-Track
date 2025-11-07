@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="20" fill="#F5F7FF"/>
+  <g transform="translate(80,80)" fill="#6C49FF">
+    <rect x="0" y="0" width="240" height="160" rx="12" fill="#FFFFFF" stroke="#EAEAFF"/>
+    <circle cx="320" cy="80" r="64" fill="#EDE6FF"/>
+    <path d="M20 200h600v12H20z" fill="#EAEAFF"/>
+  </g>
+  <text x="120" y="420" fill="#6C49FF" font-family="Poppins, Arial" font-size="28">Offline Attendance</text>
+</svg>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Demo - EduTrack Rural</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>EduTrack Rural</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="demo.html">Live Demo</a></li>
+                <li><a href="dashboard.html">Dashboard Preview</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="demo-app" data-aos="fade-up">
+        <h2>Live Demo: QR Attendance Scanner</h2>
+        <p>Simulate scanning a student's QR code. Allow camera access for mock scanning (works offline).</p>
+        <div class="video-wrap">
+            <video id="video" width="300" height="200" autoplay></video>
+            <div id="scanIndicator" class="scan-indicator" aria-hidden="true"></div>
+        </div>
+        <div style="margin-top:.6rem">
+            <button id="scanBtn" class="btn-primary">Scan QR Code</button>
+            <div id="result" style="display:inline-block;margin-left:0.8rem"></div>
+        </div>
+        <p>Mock Attendance: <span id="attendance">0 students marked</span></p>
+
+        <hr style="margin:1rem 0" />
+        <h3>Test QR generator</h3>
+        <p>Generate a test QR for <strong>Santhosh (STU001)</strong> and download it for offline testing.</p>
+        <div id="qrTestArea">
+            <div id="qrHolder"></div>
+            <div style="margin-top:.5rem">
+                <button id="genQrBtn" class="btn-secondary">Generate QR for STU001</button>
+                <a id="downloadQr" class="btn-primary" style="display:none;margin-left:.6rem" download="STU001-qr.png">Download QR</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 EduTrack Rural. <a href="contact.html">Contact Us</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+    <!-- QR generator library (creates test QR images client-side) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+    <script src="js/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="20" fill="#F7FBFF"/>
+  <g transform="translate(100,80)" fill="#6A5AE0">
+    <rect x="0" y="0" width="600" height="320" rx="18" fill="#fff" stroke="#F1F0FF"/>
+    <rect x="40" y="60" width="80" height="180" rx="6" fill="#EDE9FF"/>
+    <rect x="140" y="30" width="80" height="210" rx="6" fill="#E2DBFF"/>
+    <rect x="240" y="100" width="80" height="140" rx="6" fill="#D8D0FF"/>
+    <rect x="340" y="20" width="80" height="220" rx="6" fill="#CFC6FF"/>
+    <rect x="440" y="140" width="80" height="100" rx="6" fill="#C6BCFF"/>
+  </g>
+  <text x="120" y="420" fill="#2F1E8A" font-family="Poppins, Arial" font-size="28">Teacher Dashboard</text>
+</svg>
